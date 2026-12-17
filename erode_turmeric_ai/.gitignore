@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.env
+turmeric.db
+static/uploads/*
+!static/uploads/.gitkeep
